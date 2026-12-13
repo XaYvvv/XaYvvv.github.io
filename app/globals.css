@@ -209,7 +209,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 .journey h3 { margin: 0 0 22px; font-size: 18px; font-weight: 600; }
 .journey .icon-heading { align-items: center; gap: 9px; }
 .journey .heading-icon { width: 24px; height: 24px; margin-top: 0; }
-.timeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
+.timeline { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
 .timeline-item { min-width: 0; text-align: center; }
 .timeline-date { margin: 0; padding: 0 4px 15px; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .timeline-detail { position: relative; border-top: 1px solid var(--line); padding: 23px 10px 0; }

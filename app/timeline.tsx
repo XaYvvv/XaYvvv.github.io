@@ -46,6 +46,15 @@ const milestones = [
     logoAlt: "ByteDance Seed official wordmark",
     href: "https://seed.bytedance.com/zh/direction/robotics",
   },
+  {
+    date: "Summer 2027",
+    dateTime: "2027",
+    organization: "DJI",
+    milestone: "Incoming team member",
+    logo: "/logos/dji.svg",
+    logoAlt: "DJI logo",
+    href: "https://www.dji.com/",
+  },
 ];
 
 export function Timeline() {
