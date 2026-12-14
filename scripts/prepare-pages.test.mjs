@@ -144,3 +144,12 @@ test('blocks source maps and embedded local paths', async t => {
   const second = await fixture(t, { html: '<p>/Users/example/private/report</p>' });
   await assert.rejects(preparePages(second.root), /Credential or local path in export/);
 });
+
+test('rejects a restored WeChat QR asset even if the page hides it', async t => {
+  for (const name of ['wechat-qr.png', 'wechat-qr.webp']) {
+    const { root } = await fixture(t, {
+      html: `<img hidden src="/${name}">`, assets: { [name]: 'retired image' },
+    });
+    await assert.rejects(preparePages(root), /retired WeChat QR/);
+  }
+});

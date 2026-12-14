@@ -3,7 +3,6 @@ import { Timeline } from "./timeline";
 import { newsItems } from "./news-data";
 import { SectionNav } from "./section-nav";
 import { HeadingIcon, IconHeading } from "./icon-heading";
-import { WechatContact } from "./wechat-contact";
 
 const links = {
   bit: "https://english.bit.edu.cn/",
@@ -136,7 +135,10 @@ export default function Home() {
             <HeadingIcon name="email" />
             <span>Email: <a href="mailto:xyu8468@gmail.com">xyu8468@gmail.com</a></span>
           </p>
-          <WechatContact><HeadingIcon name="wechat" /></WechatContact>
+          <p className="contact-line">
+            <HeadingIcon name="wechat" />
+            <span>WeChat: XYv6626</span>
+          </p>
         </div>
         <Timeline />
       </section>
