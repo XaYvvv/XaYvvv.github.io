@@ -59,6 +59,10 @@ export async function preparePages(root) {
   const htmlFiles = files.filter(file => file.endsWith('.html'));
   if (!htmlFiles.includes(path.join(output, 'index.html'))) throw new Error('Missing exported homepage');
   const publicFiles = await walk(publicRoot);
+  // A withdrawn QR code must not return, even if an old page references it.
+  if (publicFiles.some(file => /^wechat-qr\./i.test(path.basename(file)))) {
+    throw new Error('Remove the retired WeChat QR image from public before publishing');
+  }
   const publicByUrl = new Map(publicFiles.map(file => ['/' + path.relative(publicRoot, file).split(path.sep).join('/'), file]));
   const used = new Set();
   const missing = new Set();
