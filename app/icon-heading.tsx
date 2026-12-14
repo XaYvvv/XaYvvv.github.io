@@ -7,7 +7,6 @@ const symbols = {
   media: <><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M7 7h10M14 11h3M14 15h3M7 18h10" /><rect x="7" y="11" width="4" height="4" rx=".5" /></>,
   education: <><path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v7c3 3 9 3 12 0v-7M22 8v8" /></>,
   email: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></>,
-  wechat: <><path d="M16.8 9.1a6 6 0 0 0-6-5.1C6.5 4 3 6.6 3 9.8A5.3 5.3 0 0 0 5.2 14l-.7 2.4 2.8-1.3 1.8.4" /><path d="M21 14c0-2.8-2.7-5-6-5s-6 2.2-6 5 2.7 5 6 5c.8 0 1.5-.1 2.2-.4l2.4 1.3-.6-2.2A4.8 4.8 0 0 0 21 14Z" /><g fill="currentColor" stroke="none"><circle cx="7.5" cy="8" r=".75" /><circle cx="12" cy="8" r=".75" /><circle cx="12.7" cy="13.3" r=".75" /><circle cx="17.2" cy="13.3" r=".75" /></g></>,
   car: <><path d="m5 10 2-6h10l2 6M3 10h18v8H3v-8Zm1 8v3m16-3v3M1 10h2m18 0h2M7 14h1m8 0h1" /></>,
   mechanism: <><circle cx="5" cy="18" r="2.5" /><circle cx="19" cy="18" r="2.5" /><circle cx="8" cy="6" r="2.5" /><circle cx="16" cy="6" r="2.5" /><path d="M5.7 15.6 7.3 8.4m9.4 0 1.6 7.2M10.5 6h3M7.5 18h9" /></>,
   gripper: <><path d="M8 3h8v5H8V3Zm4 5v4M6 12h12M6 12l-4 5 4 5 3-3m9-7 4 5-4 5-3-3" /></>,

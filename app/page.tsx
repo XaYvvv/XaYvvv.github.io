@@ -135,10 +135,6 @@ export default function Home() {
             <HeadingIcon name="email" />
             <span>Email: <a href="mailto:xyu8468@gmail.com">xyu8468@gmail.com</a></span>
           </p>
-          <p className="contact-line">
-            <HeadingIcon name="wechat" />
-            <span>WeChat: XYv6626</span>
-          </p>
         </div>
         <Timeline />
       </section>
